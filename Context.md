@@ -1,0 +1,1 @@
+The context is one of the three main data items which is passed from the Tool Consumer when a user launches a Tool (the other two items are user and role).  The context represents the place within the Tool Consumer from which the user launched the Tool.  Typically this would be a course in an LMS. Other kinds of contexts might be ‘group’ or ‘project’.

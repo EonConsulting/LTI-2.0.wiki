@@ -1,0 +1,1 @@
+An object representing a person logged into a Tool Consumer.  The Tool Consumer may delegate the authentication process to another system (e.g. an LDAP server). A user will have a unique ID and typically have properties such as first name, last name and email address.

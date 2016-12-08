@@ -1,1 +1,3 @@
 LTI is essentially provided a means of connecting two systems together: a “Tool Consumer” which “consumes” the tool, and a “Tool Provider” which “provides” the Tool to be used in the Tool Consumer.  A Tool Consumer would typically be an LMS.  Examples of Tool Providers include an externally hosted testing system or servers containing externally hosted premium content.
+Click here to view the picture. 
+![ Overview of Learning Tools Interoperability.](https://postimg.org/image/a54b5u7sb/)

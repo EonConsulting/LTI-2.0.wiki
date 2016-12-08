@@ -1,0 +1,1 @@
+Profiles are used to describe the nature of a Tool Consumer or a Tool.

@@ -1,0 +1,3 @@
+Tool Settings
+
+The Tool Settings service allows a Tool Provider to manage settings which are stored within the Tool Consumer and passed as custom parameters in a basic-lti-launch-request message. A setting has a name and value, both represented as strings.  A setting is associated with a particular resource: Tool Proxy (system-wide), Context or Resource Link.  In addition to the RESTful service, system-wide settings may be specified in the Tool Proxy.  This allows, for example, a license key to be included in every launch request from the Tool Consumer.  A setting at the Context level could, for example, enable a publisher to associate the ISBN number of a textbook with a course.  This association would be maintained across context operations such as course copies.

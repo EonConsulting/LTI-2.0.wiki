@@ -1,1 +1,5 @@
+
+***
 The learning tool interoperability 2.1 has been under development for several year .It’s all about services and events.LTI 2 builds on LT1.LTI 2.1 use  REST and JSON-LD to deliver new functionality that passes from a Tool Consumer to a handler within the Tool Provider system.
+
+***
